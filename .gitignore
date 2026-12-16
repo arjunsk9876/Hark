@@ -20,3 +20,6 @@ build/
 
 # Claude Code worktrees
 .claude/
+Training/Data/
+Training/*.mlmodel
+Training/Split/

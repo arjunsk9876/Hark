@@ -1,0 +1,69 @@
+{
+  "targets": {
+    "railroad_crossing_bell": [
+      "railroad crossing bell",
+      "level crossing bell",
+      "train crossing warning bell",
+      "railway crossing alarm",
+      "rail crossing signal ding"
+    ],
+    "car_alarm": [
+      "car alarm",
+      "car alarm siren outdoors",
+      "car alarm street",
+      "vehicle alarm going off"
+    ],
+    "burglar_alarm": [
+      "burglar alarm",
+      "house alarm siren",
+      "intruder alarm",
+      "alarm bell building",
+      "security alarm siren",
+      "alarm siren building outside"
+    ],
+    "jackhammer": [
+      "jackhammer",
+      "pneumatic drill road",
+      "concrete breaker",
+      "road drill street",
+      "pneumatic hammer"
+    ],
+    "leaf_blower": [
+      "leaf blower",
+      "gas leaf blower",
+      "leafblower",
+      "garden blower",
+      "blower yard",
+      "backpack blower"
+    ],
+    "construction": [
+      "construction site",
+      "construction machinery",
+      "excavator",
+      "building site ambience",
+      "bulldozer",
+      "cement mixer"
+    ]
+  },
+  "esc50_background_exclude": [
+    "siren",
+    "car_horn",
+    "train",
+    "helicopter",
+    "chainsaw",
+    "clock_alarm",
+    "engine",
+    "hand_saw",
+    "vacuum_cleaner"
+  ],
+  "merges": {
+    "alarm": [
+      "burglar_alarm",
+      "car_alarm"
+    ],
+    "construction_noise": [
+      "jackhammer",
+      "construction"
+    ]
+  }
+}

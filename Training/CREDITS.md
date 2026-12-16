@@ -1,0 +1,364 @@
+# Training data credits
+
+Audio clips from Freesound (https://freesound.org), used to train the extra
+sound model. ESC-50 (Piczak, 2015, CC BY-NC 3.0) supplies the background class.
+
+Licenses: http://creativecommons.org/publicdomain/zero/1.0/: 255, http://creativecommons.org/licenses/by/3.0/: 28, https://creativecommons.org/licenses/by/4.0/: 57
+
+## burglar_alarm
+
+- "SFX HIGH PITCH ALARM INCREASING FREQ 01.wav" by Oddworld (zero) https://freesound.org/people/Oddworld/sounds/125103/
+- "Burglar Alarm" by melokacool (zero) https://freesound.org/people/melokacool/sounds/613652/
+- "Number pad 1.wav" by phatkatz4 (zero) https://freesound.org/people/phatkatz4/sounds/202074/
+- "Alarm" by melokacool (zero) https://freesound.org/people/melokacool/sounds/613653/
+- "burglar alarm siren long alert warning sound" by vyclops (zero) https://freesound.org/people/vyclops/sounds/714404/
+- "Burglar Alarm.mp3" by rhostik (zero) https://freesound.org/people/rhostik/sounds/220903/
+- "House fire or burglar alarm with ending" by syntheffects (zero) https://freesound.org/people/syntheffects/sounds/563284/
+- "Smoke Detector Alarm" by Qvantor (zero) https://freesound.org/people/Qvantor/sounds/882929/
+- "240219_001_Tr1_2_Sirens_in_distance_ORTF_192kHz_32bit-float" by TSP-Talk (zero) https://freesound.org/people/TSP-Talk/sounds/724115/
+- "Alarma de Emergencia (Alarmar).wav" by valeulloam97 (zero) https://freesound.org/people/valeulloam97/sounds/532821/
+- "Oh great, Let's move.mp3" by OGMeek (zero) https://freesound.org/people/OGMeek/sounds/172081/
+- "Alarm 2.mp3" by OGMeek (zero) https://freesound.org/people/OGMeek/sounds/172075/
+- "alarm" by Leszek_Szary (zero) https://freesound.org/people/Leszek_Szary/sounds/171493/
+- "alarm" by Leszek_Szary (zero) https://freesound.org/people/Leszek_Szary/sounds/171496/
+- "Red Alert Alarm" by Qvantor (zero) https://freesound.org/people/Qvantor/sounds/882936/
+- "Alarm/Siren Sound 01" by chungus43A (zero) https://freesound.org/people/chungus43A/sounds/610056/
+- "arming burglar alarm 2.wav" by odilonmarcenaro (by) https://freesound.org/people/odilonmarcenaro/sounds/238562/
+- "Burgular Alarm: "System Arming", "System Unset"" by iainmccurdy (by) https://freesound.org/people/iainmccurdy/sounds/680511/
+- "house alarm.wav" by kwahmah_02 (by) https://freesound.org/people/kwahmah_02/sounds/244917/
+- "Arming intruder alarm, with zome alert" by odilonmarcenaro (by) https://freesound.org/people/odilonmarcenaro/sounds/238561/
+- "Intruder alarm and scraping stereo loop" by ChrisReierson (by) https://freesound.org/people/ChrisReierson/sounds/417423/
+- "Native Hen.flac" by guyburns (by) https://freesound.org/people/guyburns/sounds/323831/
+- "Henchman Intruder Alert" by beyercreative (by) https://freesound.org/people/beyercreative/sounds/812813/
+- "School Bell Ringing" by Qvantor (zero) https://freesound.org/people/Qvantor/sounds/882928/
+- "Alarm_01.wav" by Ryding (by) https://freesound.org/people/Ryding/sounds/205951/
+- "alarm-SecurityBreach-2sec.ogg" by Lalks (by) https://freesound.org/people/Lalks/sounds/336890/
+- "security alarm" by SamsterBirdies (zero) https://freesound.org/people/SamsterBirdies/sounds/561348/
+- "Alarm Siren.wav" by mirkosukovic (by) https://freesound.org/people/mirkosukovic/sounds/435666/
+- "smoke detector" by adamcreeper (zero) https://freesound.org/people/adamcreeper/sounds/780508/
+- "003 - Invasion Alarm.mp3" by o_ultimo (by) https://freesound.org/people/o_ultimo/sounds/324394/
+- "Nuclear Alarm" by Qvantor (zero) https://freesound.org/people/Qvantor/sounds/882935/
+- "Evacuation Alarm Whoop" by Qvantor (zero) https://freesound.org/people/Qvantor/sounds/882931/
+- "Building alarm" by Clagnar (zero) https://freesound.org/people/Clagnar/sounds/624790/
+- "Security alarm" by thegreatbelow (zero) https://freesound.org/people/thegreatbelow/sounds/546542/
+- "Factory Warning Buzzer" by Qvantor (zero) https://freesound.org/people/Qvantor/sounds/882932/
+- "analog_bass_04.wav" by junggle (by) https://freesound.org/people/junggle/sounds/31248/
+- "Security Alarm" by JSilverSound (zero) https://freesound.org/people/JSilverSound/sounds/381957/
+- "Alarm Backwards Slower.aif" by JohnLaVine333 (zero) https://freesound.org/people/JohnLaVine333/sounds/658847/
+- "Siren ( Carpeted Hallway Ambient ).wav" by JohnLaVine333 (zero) https://freesound.org/people/JohnLaVine333/sounds/405585/
+- "Alarm Backwards Slow.aif" by JohnLaVine333 (zero) https://freesound.org/people/JohnLaVine333/sounds/658848/
+- "Siren ( Concrete Stairwell Direct ).wav" by JohnLaVine333 (zero) https://freesound.org/people/JohnLaVine333/sounds/405590/
+- "Siren ( Carpeted Hallway Direct ).wav" by JohnLaVine333 (zero) https://freesound.org/people/JohnLaVine333/sounds/405592/
+- "Alarm Backwards.aif" by JohnLaVine333 (zero) https://freesound.org/people/JohnLaVine333/sounds/658846/
+
+## car_alarm
+
+- "Car passing by and setting distant alarm on" by christos71 (zero) https://freesound.org/people/christos71/sounds/807730/
+- "car alarm shorter.wav" by Dienamyte (zero) https://freesound.org/people/Dienamyte/sounds/548471/
+- "Car alarm" by aaron.drh (zero) https://freesound.org/people/aaron.drh/sounds/513942/
+- "Car alarm shift" by itinerantmonk108 (zero) https://freesound.org/people/itinerantmonk108/sounds/733086/
+- "Car Alarm in Parking Structure.wav" by erkanozan (zero) https://freesound.org/people/erkanozan/sounds/51747/
+- "Car Alarm MUS 152.mp3" by ja20208 (zero) https://freesound.org/people/ja20208/sounds/570218/
+- "car alarm lights switched on beeps.wav" by RutgerMuller (zero) https://freesound.org/people/RutgerMuller/sounds/50886/
+- "Car Alarm - Neighborhood" by Filmscore (zero) https://freesound.org/people/Filmscore/sounds/872237/
+- "Distant Alarm Car.aif" by noesunatarea (zero) https://freesound.org/people/noesunatarea/sounds/462414/
+- "car alarm.wav" by Dienamyte (zero) https://freesound.org/people/Dienamyte/sounds/548470/
+- "Miscjdr_ Car Alarm remote clicks locks and beep medium distance.wav" by jdr3productions (zero) https://freesound.org/people/jdr3productions/sounds/396137/
+- "Car Alarm.flac" by qubodup (zero) https://freesound.org/people/qubodup/sounds/185474/
+- "Car Door Alarm" by chungus43A (zero) https://freesound.org/people/chungus43A/sounds/733505/
+- "car alarm lights switched on beeps 2.wav" by RutgerMuller (zero) https://freesound.org/people/RutgerMuller/sounds/50887/
+- "Car Alarm Distant.wav" by Romeo_Kaleikau (zero) https://freesound.org/people/Romeo_Kaleikau/sounds/588245/
+- "QUIQUEMPOIS_Justine_2016_2017_spaceCarBlinker.wav" by iut_Paris8 (zero) https://freesound.org/people/iut_Paris8/sounds/390151/
+- "car.wav" by Melilaura (zero) https://freesound.org/people/Melilaura/sounds/533160/
+- "Alarm Fa_hre.mp3" by ChaliceWell (zero) https://freesound.org/people/ChaliceWell/sounds/640255/
+- "Alarm auto.mp3" by ChaliceWell (zero) https://freesound.org/people/ChaliceWell/sounds/640256/
+- "Melodica Car Horn Imitation" by Robo9418 (zero) https://freesound.org/people/Robo9418/sounds/868012/
+- "Alarm_Car_Parking.wav" by cribbler (zero) https://freesound.org/people/cribbler/sounds/440419/
+- "Left keys in car alarm" by realgtro (zero) https://freesound.org/people/realgtro/sounds/581225/
+- "Car_Alarm_Sound01.aif" by kreationz_100 (zero) https://freesound.org/people/kreationz_100/sounds/439257/
+- "Car Door Porter Beeps Muffled.mp3" by RutgerMuller (zero) https://freesound.org/people/RutgerMuller/sounds/50696/
+- "01-alarma-consolidated.wav" by THsalo (zero) https://freesound.org/people/THsalo/sounds/533446/
+- "Distant horn beeps 09.flac" by TRP (zero) https://freesound.org/people/TRP/sounds/575262/
+- "caralarm.mp3" by BabelFishTank (zero) https://freesound.org/people/BabelFishTank/sounds/534976/
+- "horn.wav" by guitarguy1985 (zero) https://freesound.org/people/guitarguy1985/sounds/54086/
+- "sirena.mp3" by sebbas414 (zero) https://freesound.org/people/sebbas414/sounds/392881/
+- "caralarm.wav" by soundingoffagain (zero) https://freesound.org/people/soundingoffagain/sounds/150981/
+- "Car service alert" by LukaCafuka (zero) https://freesound.org/people/LukaCafuka/sounds/753358/
+- "BiLevel Cab Car cabin buzzer" by chungus43A (zero) https://freesound.org/people/chungus43A/sounds/745668/
+- "CAR DOOR CHIME.wav" by metrostock99 (zero) https://freesound.org/people/metrostock99/sounds/345067/
+- "Car Horn" by danlucaz (zero) https://freesound.org/people/danlucaz/sounds/517673/
+- "Short Car Alarm (Stretched Version)" by vazdaz (zero) https://freesound.org/people/vazdaz/sounds/812784/
+- "Alarma de carro.wav" by valeulloam97 (zero) https://freesound.org/people/valeulloam97/sounds/532820/
+- "police in Paris.wav" by Vinztromb (zero) https://freesound.org/people/Vinztromb/sounds/532683/
+- "MACHADO_JOANNA_2018_2019_ALARM.wav" by iut_Paris8 (zero) https://freesound.org/people/iut_Paris8/sounds/466772/
+- "Signal of the police car." by urupin (zero) https://freesound.org/people/urupin/sounds/233984/
+- "alarma.wav" by milton. (zero) https://freesound.org/people/milton./sounds/462790/
+- "School Bell Chime (60BPM)" by melokacool (zero) https://freesound.org/people/melokacool/sounds/662161/
+- "Scary School Bell" by melokacool (zero) https://freesound.org/people/melokacool/sounds/613691/
+- "School Bell" by melokacool (zero) https://freesound.org/people/melokacool/sounds/613690/
+- "European Police siren 2" by chungus43A (zero) https://freesound.org/people/chungus43A/sounds/819893/
+- "School Bell Chime" by melokacool (zero) https://freesound.org/people/melokacool/sounds/662162/
+- "European Police siren 1" by chungus43A (zero) https://freesound.org/people/chungus43A/sounds/819894/
+- "TAKHALLOUFT_Farrah_2017_2018_POLICE-SIREN.wav" by iut_Paris8 (zero) https://freesound.org/people/iut_Paris8/sounds/428175/
+- "Sirens.wav" by tlabrant1 (zero) https://freesound.org/people/tlabrant1/sounds/658724/
+- "sfx_seatbelt warning_auto.wav" by bajko (zero) https://freesound.org/people/bajko/sounds/384967/
+- "Car 011" by giaxaomuop_audio (zero) https://freesound.org/people/giaxaomuop_audio/sounds/767030/
+- "Ambulance sirens" by AudioPapkin (zero) https://freesound.org/people/AudioPapkin/sounds/716552/
+- "boom-fireworks-car-alarm.mp3" by SoundEffectsPodcast_com (by) https://freesound.org/people/SoundEffectsPodcast_com/sounds/260627/
+- "Car Lock Key Door Open And Close (Opel Mokka) (2024) (Disarm) (Alarm) [Beep 2 Times)" by MirandaNicolas2009 (by) https://freesound.org/people/MirandaNicolas2009/sounds/842483/
+- "Fugue for Cathedral Bell and Car Alarm.wav" by InspectorJ (by) https://freesound.org/people/InspectorJ/sounds/417768/
+- "CarAlarm_stereo_bip.wav" by passAirmangrace (by) https://freesound.org/people/passAirmangrace/sounds/340898/
+- "Car Alarm" by curious_world_on_youtube (by) https://freesound.org/people/curious_world_on_youtube/sounds/825474/
+- "Car Alarm Horn, Walking Past, A.wav" by InspectorJ (by) https://freesound.org/people/InspectorJ/sounds/402958/
+- "Car Alarm.wav" by theplax (by) https://freesound.org/people/theplax/sounds/685526/
+- "Outdoor Car Alarm.aif" by fraioscar (by) https://freesound.org/people/fraioscar/sounds/98973/
+- "Car Alarm, Distant, A.wav" by InspectorJ (by) https://freesound.org/people/InspectorJ/sounds/422051/
+- "Carr_alarm.wav" by anez (by) https://freesound.org/people/anez/sounds/403430/
+- "switching the car alarm on and off.aif" by Tomlija (by) https://freesound.org/people/Tomlija/sounds/104803/
+- "treAccc4.wav" by tomerbe (by) https://freesound.org/people/tomerbe/sounds/546191/
+- "95-alarma.wav" by sofi.om (by) https://freesound.org/people/sofi.om/sounds/428484/
+- "violinstereoloopracecaralarm.wav" by NoiseCollector (by) https://freesound.org/people/NoiseCollector/sounds/46433/
+- "CarAlarmArmedExternal01.wav" by Otakua (by) https://freesound.org/people/Otakua/sounds/217990/
+- "TC2000.08.Cabalen.TeChupasteTodo.wav" by rfhache (by) https://freesound.org/people/rfhache/sounds/58388/
+- "keys_in_ignition_warning.wav" by joedeshon (by) https://freesound.org/people/joedeshon/sounds/117041/
+- "320d_1.wav" by pempi (by) https://freesound.org/people/pempi/sounds/33459/
+- "SIRENE" by Julien Nicolas (by) https://freesound.org/people/Julien%20Nicolas/sounds/242101/
+- "siren-02-ambulance.ogg" by Lalks (by) https://freesound.org/people/Lalks/sounds/336894/
+- "alarma_spark.wav" by comountaller (by) https://freesound.org/people/comountaller/sounds/325894/
+- "Car 010" by giaxaomuop_audio (zero) https://freesound.org/people/giaxaomuop_audio/sounds/767029/
+- "Car 009" by giaxaomuop_audio (zero) https://freesound.org/people/giaxaomuop_audio/sounds/767028/
+- "Car 008" by giaxaomuop_audio (zero) https://freesound.org/people/giaxaomuop_audio/sounds/767027/
+- "Car 007" by giaxaomuop_audio (zero) https://freesound.org/people/giaxaomuop_audio/sounds/767026/
+- "Car 006" by giaxaomuop_audio (zero) https://freesound.org/people/giaxaomuop_audio/sounds/767025/
+- "distanced car alarm.wav" by chloeg830 (zero) https://freesound.org/people/chloeg830/sounds/571994/
+- "Car Alarm (RAW).wav" by hishiad (zero) https://freesound.org/people/hishiad/sounds/488549/
+- "Car Alarm.wav" by marcolo91 (zero) https://freesound.org/people/marcolo91/sounds/156100/
+
+## construction
+
+- "Construction Site - Bicycle (Back) 1.wav" by myrararara (zero) https://freesound.org/people/myrararara/sounds/412770/
+- "20131204_Construction Site_ZoomH2nXY.wav" by Soundscape_Leuphana (zero) https://freesound.org/people/Soundscape_Leuphana/sounds/209798/
+- "Explosion at a construction site.wav" by Ohrwurm (zero) https://freesound.org/people/Ohrwurm/sounds/97896/
+- "Construction site with a tractor" by antique98 (zero) https://freesound.org/people/antique98/sounds/160679/
+- "Construction_Site_Pickhammer.WAV" by ivolipa (zero) https://freesound.org/people/ivolipa/sounds/337096/
+- "Construction_Site_Cat_2.WAV" by ivolipa (zero) https://freesound.org/people/ivolipa/sounds/337097/
+- "Construction_Site_Cat_1.WAV" by ivolipa (zero) https://freesound.org/people/ivolipa/sounds/337098/
+- "20131204_Construction Work_ZoomH2nXY.wav" by Soundscape_Leuphana (zero) https://freesound.org/people/Soundscape_Leuphana/sounds/209801/
+- "20131119_Hammering at the buliding site _ZoomH6XY.wav " by Soundscape_Leuphana (zero) https://freesound.org/people/Soundscape_Leuphana/sounds/210048/
+- "VEHCnst_Street Construction Cement Mixer Truck Air Brake_Usi Pro AB_RambleRecordings_003" by buzkill (zero) https://freesound.org/people/buzkill/sounds/825462/
+- "VEHCnst_Street Construction Cement Mixer Truck Air Brake_Usi Pro AB_RambleRecordings_001" by buzkill (zero) https://freesound.org/people/buzkill/sounds/825460/
+- "VEHCnst_Street Construction Cement Mixer Truck Loud Whistle_Usi Pro AB_RambleRecordings_001" by buzkill (zero) https://freesound.org/people/buzkill/sounds/825464/
+- "VEHCnst_Street Construction Cement Mixer Truck Loud Whistle_Usi Pro AB_JackChildress_RambleRecordings_002" by buzkill (zero) https://freesound.org/people/buzkill/sounds/825465/
+- "VEHCnst_Street Construction Cement Mixer Truck Air Brake_Usi Pro AB_RambleRecordings_004" by buzkill (zero) https://freesound.org/people/buzkill/sounds/825463/
+- "VEHCnst_Street Construction Cement Mixer Truck Air Brake_Usi Pro AB_RambleRecordings_002" by buzkill (zero) https://freesound.org/people/buzkill/sounds/825461/
+- "Forklift reverse beeping" by peridactyloptrix (zero) https://freesound.org/people/peridactyloptrix/sounds/221927/
+- "Construction site, landfill 03" by cabled_mess (zero) https://freesound.org/people/cabled_mess/sounds/332633/
+- "Construction site, landfill 04" by cabled_mess (zero) https://freesound.org/people/cabled_mess/sounds/332632/
+- "Industrial grinder" by peridactyloptrix (zero) https://freesound.org/people/peridactyloptrix/sounds/221926/
+- "Heavy drill" by peridactyloptrix (zero) https://freesound.org/people/peridactyloptrix/sounds/221928/
+- "Continuous mechanical whir " by peridactyloptrix (zero) https://freesound.org/people/peridactyloptrix/sounds/221932/
+- "Sliding Concrete Blocks.mp3" by sassyde (zero) https://freesound.org/people/sassyde/sounds/271131/
+- "Pouring Gravel.mp3" by sassyde (zero) https://freesound.org/people/sassyde/sounds/271130/
+- "hammerloop.aif" by subcidal (zero) https://freesound.org/people/subcidal/sounds/117063/
+- "bighammernahtwoo.wav" by subcidal (zero) https://freesound.org/people/subcidal/sounds/117061/
+- "bighammergitter.wav" by subcidal (zero) https://freesound.org/people/subcidal/sounds/117059/
+- "Ambient 3.WAV" by Ninafoletti (zero) https://freesound.org/people/Ninafoletti/sounds/253752/
+- "hammernahtwo.wav" by subcidal (zero) https://freesound.org/people/subcidal/sounds/117064/
+- "cement mixer.wav" by deleted_user_162443 (zero) https://freesound.org/people/deleted_user_162443/sounds/584389/
+- "Heavy machinery at work.wav" by reacthor (zero) https://freesound.org/people/reacthor/sounds/130795/
+- "MarteauPiqueur.wav" by davidou (zero) https://freesound.org/people/davidou/sounds/88466/
+- "Gathering Stone Resources.flac" by qubodup (zero) https://freesound.org/people/qubodup/sounds/184383/
+- "2022-03-05-taipei-construction-hammer-zoom-h5-okm-ii-002.wav" by ilmari_freesound (zero) https://freesound.org/people/ilmari_freesound/sounds/623115/
+- "2022-03-05-taipei-construction-hammer-zoom-h5-okm-ii-004.wav" by ilmari_freesound (zero) https://freesound.org/people/ilmari_freesound/sounds/623113/
+- "Tractor moving in construction site.wav" by G.Lamont (zero) https://freesound.org/people/G.Lamont/sounds/118067/
+- "2022-03-05-taipei-construction-hammer-zoom-h5-okm-ii-001.wav" by ilmari_freesound (zero) https://freesound.org/people/ilmari_freesound/sounds/623116/
+- "S24-28 Footsteps movement & hammering; reverberant construction site.wav" by craigsmith (zero) https://freesound.org/people/craigsmith/sounds/675147/
+- "2022-03-05-taipei-construction-hammer-zoom-h5-okm-ii-003.wav" by ilmari_freesound (zero) https://freesound.org/people/ilmari_freesound/sounds/623114/
+- "R16-22-Construction Site Ambience.wav" by craigsmith (zero) https://freesound.org/people/craigsmith/sounds/479554/
+- "construct_002.wav" by tec_studio (zero) https://freesound.org/people/tec_studio/sounds/107275/
+- "construct_001.wav" by tec_studio (zero) https://freesound.org/people/tec_studio/sounds/107274/
+- "Beeps alarm like reverse construction kids screams Saint John 191003.flac" by TRP (zero) https://freesound.org/people/TRP/sounds/573816/
+- "Construction Drill.wav" by Sonoticai (zero) https://freesound.org/people/Sonoticai/sounds/523777/
+- "Construction metal sounds" by Toni_Quiroga (zero) https://freesound.org/people/Toni_Quiroga/sounds/339971/
+- "20131119Three times Hammering construction_Zoom6YX.wav" by Soundscape_Leuphana (zero) https://freesound.org/people/Soundscape_Leuphana/sounds/210064/
+- "20131204_Hammering Construction_ZoomH2XY.wav" by Soundscape_Leuphana (zero) https://freesound.org/people/Soundscape_Leuphana/sounds/209800/
+- "Driven Pile SFX 01" by TheEndOfACycle (zero) https://freesound.org/people/TheEndOfACycle/sounds/674304/
+- "Driven Pile SFX 02" by TheEndOfACycle (zero) https://freesound.org/people/TheEndOfACycle/sounds/674305/
+- "TRUCK_DISTANCE_04_14_2020_009.wav" by G_M_D_THREE (zero) https://freesound.org/people/G_M_D_THREE/sounds/513529/
+- "Idling Truck stereo" by itinerantmonk108 (zero) https://freesound.org/people/itinerantmonk108/sounds/864821/
+- "construction machinery digger front loader big truck diesel rev working good for exhaust shot India.flac" by kyles (zero) https://freesound.org/people/kyles/sounds/451344/
+- "AmbientMachinery.m4a" by amyhardy (zero) https://freesound.org/people/amyhardy/sounds/514506/
+- "constructn site generic.wav" by cognito perceptu (zero) https://freesound.org/people/cognito%20perceptu/sounds/57584/
+- "Drill bits falling 02.wav" by dersinnsspace (zero) https://freesound.org/people/dersinnsspace/sounds/418483/
+- "ZOOM0017.WAV" by mishanya9 (zero) https://freesound.org/people/mishanya9/sounds/695808/
+- "ZOOM0012.WAV" by mishanya9 (zero) https://freesound.org/people/mishanya9/sounds/695803/
+- "laser cutter inside.wav" by aerror (zero) https://freesound.org/people/aerror/sounds/328757/
+- "laser cutter on and off.wav" by aerror (zero) https://freesound.org/people/aerror/sounds/328756/
+- "drill.wav" by aerror (zero) https://freesound.org/people/aerror/sounds/328753/
+- "Drill_Noises_02" by SignatureSoundsOrg (zero) https://freesound.org/people/SignatureSoundsOrg/sounds/873409/
+- "Construction Site - Bicycle (Front) 1.wav" by myrararara (by) https://freesound.org/people/myrararara/sounds/412772/
+- "Construction Site - Heater & Stick 2.wav" by myrararara (by) https://freesound.org/people/myrararara/sounds/412775/
+- "Construction Site - Heater & Stick 3.wav" by myrararara (by) https://freesound.org/people/myrararara/sounds/412774/
+- "Construction Site - Bicycle (Back) 2.wav" by myrararara (by) https://freesound.org/people/myrararara/sounds/412773/
+- "Construction Site - Bicycle (Front) 2.wav" by myrararara (by) https://freesound.org/people/myrararara/sounds/412771/
+- "jackhammer.wav" by Tomlija (by) https://freesound.org/people/Tomlija/sounds/98859/
+- "Kovovy_ram.wav" by 13GPanska_Tatar_Filip (by) https://freesound.org/people/13GPanska_Tatar_Filip/sounds/378589/
+- "demolish old building  004.wav" by klankbeeld (by) https://freesound.org/people/klankbeeld/sounds/346035/
+- "bricks.wav" by Unisha_17 (by) https://freesound.org/people/Unisha_17/sounds/446664/
+- "industrial_tools_jackhammer_operating_001.wav" by soundscalpel.com (by) https://freesound.org/people/soundscalpel.com/sounds/110621/
+- "Wheelbarrow.WAV" by saeiddorrani (by) https://freesound.org/people/saeiddorrani/sounds/623088/
+- "Pneumatic Drill" by freekit (by) https://freesound.org/people/freekit/sounds/719921/
+- "Chipping concrete floor.wav" by Roulaine (by) https://freesound.org/people/Roulaine/sounds/267976/
+- "Tractor Dumping Cobblestones – Stone Unloading" by ReflektWave (by) https://freesound.org/people/ReflektWave/sounds/876046/
+- "Tractor Dumping Cobblestones – Stone Drop 02" by ReflektWave (by) https://freesound.org/people/ReflektWave/sounds/876047/
+- "Jackhammer" by MrAuralization (by) https://freesound.org/people/MrAuralization/sounds/317361/
+- "JCB operating on construction site" by alanmckinney (by) https://freesound.org/people/alanmckinney/sounds/145226/
+- "construction.mp3" by morgantj (by) https://freesound.org/people/morgantj/sounds/59594/
+- "20060304.bangs.construction.wav" by dobroide (by) https://freesound.org/people/dobroide/sounds/16629/
+- "Construction, Jackhammer Manual, A.wav" by InspectorJ (by) https://freesound.org/people/InspectorJ/sounds/417281/
+
+## jackhammer
+
+- "Plumber with jackhammer 2" by Artematiko (zero) https://freesound.org/people/Artematiko/sounds/641508/
+- "construction jackhammer 300m.flac" by kyles (zero) https://freesound.org/people/kyles/sounds/637390/
+- "construction jackhammer nearby.flac" by kyles (zero) https://freesound.org/people/kyles/sounds/637394/
+- "construction jackhammer reflected1.flac" by kyles (zero) https://freesound.org/people/kyles/sounds/637401/
+- "Jackhammering wall tiles.m4a" by osaka78 (zero) https://freesound.org/people/osaka78/sounds/661215/
+- "Tsamp12_Massey_Jackhammer.wav" by rabbydaw (zero) https://freesound.org/people/rabbydaw/sounds/504182/
+- "Baustelle/construction area, Arbeitsgerät/working tool, jackhammer.mp3" by Filmheldin (zero) https://freesound.org/people/Filmheldin/sounds/501157/
+- "Jackhammer work (outside)" by Breviceps (zero) https://freesound.org/people/Breviceps/sounds/453393/
+- "Sound FX - Jackhammer.wav" by fauxpress (zero) https://freesound.org/people/fauxpress/sounds/42097/
+- "Jackhammer;close .wav" by HonorHunter (zero) https://freesound.org/people/HonorHunter/sounds/271662/
+- "Urban - Jack Hammer / Cement Drilling" by RavenWolfProds (zero) https://freesound.org/people/RavenWolfProds/sounds/608816/
+- "Tsamp6_Tool_Noise.wav" by rabbydaw (zero) https://freesound.org/people/rabbydaw/sounds/504174/
+- "JackHammer.wav" by Mark_Ian (zero) https://freesound.org/people/Mark_Ian/sounds/131918/
+- "MarteauPiqueur.wav" by davidou (zero) https://freesound.org/people/davidou/sounds/88466/
+- "Jack Hammer breaking up concrete (short burst)" by thomaspettigrew (zero) https://freesound.org/people/thomaspettigrew/sounds/273697/
+- "3 JACKHAMMERS.aif" by charliemidi (zero) https://freesound.org/people/charliemidi/sounds/68080/
+- "distant backhoe pneumatic hammer" by itinerantmonk108 (zero) https://freesound.org/people/itinerantmonk108/sounds/705156/
+- "deconstruction noise stone-drill" by y.t. (zero) https://freesound.org/people/y.t./sounds/703567/
+- "Bled Cement Mixer House Construction.WAV" by freesoundjon01 (zero) https://freesound.org/people/freesoundjon01/sounds/323783/
+- "Air Compressor On Off.wav" by lmbubec (zero) https://freesound.org/people/lmbubec/sounds/119436/
+- "Motorbike Idling.wav" by lmbubec (zero) https://freesound.org/people/lmbubec/sounds/119455/
+- "jackhammer static 107 9.wav" by cognito perceptu (zero) https://freesound.org/people/cognito%20perceptu/sounds/165264/
+- "concrete_block2.wav" by mannhawks (zero) https://freesound.org/people/mannhawks/sounds/248321/
+- "hammer.wav" by memexikon (zero) https://freesound.org/people/memexikon/sounds/690/
+- "Jack Hammer3.wav" by tec_studio (zero) https://freesound.org/people/tec_studio/sounds/585668/
+- "Jack Hammer Edit 1 Export 1.wav" by ahunta (zero) https://freesound.org/people/ahunta/sounds/447840/
+- "Jackhammer" by gabrielvincensini (zero) https://freesound.org/people/gabrielvincensini/sounds/802164/
+- "Road Work Pneumatic drill" by AlexMilsom (zero) https://freesound.org/people/AlexMilsom/sounds/749697/
+- "Construction_Site_Pickhammer.WAV" by ivolipa (zero) https://freesound.org/people/ivolipa/sounds/337096/
+- "Construction_Site_Cat_2.WAV" by ivolipa (zero) https://freesound.org/people/ivolipa/sounds/337097/
+- "Construction_Site_Cat_1.WAV" by ivolipa (zero) https://freesound.org/people/ivolipa/sounds/337098/
+- "Switch.Big.Power.wav" by jessepash (zero) https://freesound.org/people/jessepash/sounds/139970/
+- "patching of the road - jackhammer near.wav" by Zabuhailo (by) https://freesound.org/people/Zabuhailo/sounds/165775/
+- "Construction, Jackhammer Manual, A.wav" by InspectorJ (by) https://freesound.org/people/InspectorJ/sounds/417281/
+- "jackhammer.aif" by Dave_Girtsman (by) https://freesound.org/people/Dave_Girtsman/sounds/554090/
+- "Jackhammer" by gabrielvincensini (by) https://freesound.org/people/gabrielvincensini/sounds/802163/
+- "Jackhammer" by MrAuralization (by) https://freesound.org/people/MrAuralization/sounds/317361/
+- "jackhammer.wav" by Tomlija (by) https://freesound.org/people/Tomlija/sounds/98859/
+- "JBF Jackhammering at a distance.aif" by cmusounddesign (by) https://freesound.org/people/cmusounddesign/sounds/119809/
+- "jackhammer.wav" by eee.dsplab (by) https://freesound.org/people/eee.dsplab/sounds/553475/
+- "Construction, Jackhammer Excavator, A.wav" by InspectorJ (by) https://freesound.org/people/InspectorJ/sounds/400991/
+- "Construction work" by pfranzen (by) https://freesound.org/people/pfranzen/sounds/416414/
+- "Jackhammer01" by chipfork71 (by) https://freesound.org/people/chipfork71/sounds/46594/
+- "granular ambience 6 jackhammer.wav" by NoiseCollector (by) https://freesound.org/people/NoiseCollector/sounds/12514/
+- "industrial_tools_jackhammer_operating_001.wav" by soundscalpel.com (by) https://freesound.org/people/soundscalpel.com/sounds/110621/
+- "20070228.jackhammer.wav" by dobroide (by) https://freesound.org/people/dobroide/sounds/31884/
+- "hackeysacklarryster3mod.wav" by NoiseCollector (by) https://freesound.org/people/NoiseCollector/sounds/7606/
+- "GORAZD_0292.wav" by Ignat (by) https://freesound.org/people/Ignat/sounds/277209/
+- "Squeaky cat purring" by jackhammer87 (by) https://freesound.org/people/jackhammer87/sounds/732877/
+- "Auto Repair Shop with Pneumatic Drill Sounds" by ericreinert (by) https://freesound.org/people/ericreinert/sounds/120227/
+- "hydraulic shears breaks concrete 001.wav" by klankbeeld (by) https://freesound.org/people/klankbeeld/sounds/541015/
+- "hydraulic shears breaks concrete 002.wav" by klankbeeld (by) https://freesound.org/people/klankbeeld/sounds/546396/
+- "Pneumatic hammer - Atlas Copco r1 - Start 4" by ldezem (zero) https://freesound.org/people/ldezem/sounds/386303/
+- "Pneumatic hammer - Deprag zn231 - Forging 4" by ldezem (zero) https://freesound.org/people/ldezem/sounds/386300/
+- "Pneumatic hammer - Atlas Copco r4n - Forging 1" by ldezem (zero) https://freesound.org/people/ldezem/sounds/386299/
+- "Pneumatic hammer - Atlas Copco r4n - Start 4" by ldezem (zero) https://freesound.org/people/ldezem/sounds/386297/
+- "Pneumatic hammer - Deprag zn231 - Start 4" by ldezem (zero) https://freesound.org/people/ldezem/sounds/386307/
+- "Pneumatic hammer - Atlas Copco r4n - Start 4" by ldezem (zero) https://freesound.org/people/ldezem/sounds/386305/
+- "Hitting metal" by mrsorbias (by) https://freesound.org/people/mrsorbias/sounds/427531/
+- "backhoe pneumatic hammer" by itinerantmonk108 (zero) https://freesound.org/people/itinerantmonk108/sounds/703463/
+
+## leaf_blower
+
+- "Far Away Leaf Blower.wav" by shelbyshark (zero) https://freesound.org/people/shelbyshark/sounds/513393/
+- "Generator and Leaf blower Idling" by Robo9418 (zero) https://freesound.org/people/Robo9418/sounds/840312/
+- "electric leaf blower" by itinerantmonk108 (zero) https://freesound.org/people/itinerantmonk108/sounds/736261/
+- "Leaf sond 2.wav" by mediagruppen (zero) https://freesound.org/people/mediagruppen/sounds/408791/
+- "Leaf Blower.wav" by Kiano.ow (zero) https://freesound.org/people/Kiano.ow/sounds/594138/
+- "TOOL-EXT_Leaf Blower_Mischa_Khensani_OwSFX" by Khensi (zero) https://freesound.org/people/Khensi/sounds/708650/
+- "Leaf Blower.aif" by m1a2t3z4 (zero) https://freesound.org/people/m1a2t3z4/sounds/131623/
+- "Laubblaeser_001.wav" by Martina_Leitschuh (zero) https://freesound.org/people/Martina_Leitschuh/sounds/628358/
+- "AmbientMachinery.m4a" by amyhardy (zero) https://freesound.org/people/amyhardy/sounds/514506/
+- "Squeaky door.wav" by scottshively (zero) https://freesound.org/people/scottshively/sounds/623557/
+- "Laubhacker.mp3" by airplaneone (zero) https://freesound.org/people/airplaneone/sounds/494995/
+- "Laubblaeser_002.wav" by Martina_Leitschuh (zero) https://freesound.org/people/Martina_Leitschuh/sounds/628359/
+- "Leaf Blower Echo gas starting.wav" by bmccoy2 (by) https://freesound.org/people/bmccoy2/sounds/518142/
+- "r05_0002.flac" by WaveAdventurer (by) https://freesound.org/people/WaveAdventurer/sounds/329816/
+- "leaf blower sound effect" by Garuda1982 (by) https://freesound.org/people/Garuda1982/sounds/570377/
+- "TOOLPowr-Samsung Galaxy Smartphone, CU_Bauer 20V Leaf Blower, Turn On, Run, Off, High Speed_Nicholas Judy_TDC" by designerschoice (by) https://freesound.org/people/designerschoice/sounds/810985/
+- "170339_Berno Smit_Leaf blower.wav" by BGS117 (by) https://freesound.org/people/BGS117/sounds/542746/
+- "TOOLPowr-Samsung Galaxy Smartphone, CU_Bauer 20V Leaf Blower, Turn On, Run, Off, Low Speed_Nicholas Judy_TDC" by designerschoice (by) https://freesound.org/people/designerschoice/sounds/810986/
+
+## railroad_crossing_bell
+
+- "Railway Crossing Warning Bell / Signal" by mycompasstv (zero) https://freesound.org/people/mycompasstv/sounds/457125/
+- "WCH Mechanical Bell" by TILE_SFX (zero) https://freesound.org/people/TILE_SFX/sounds/857864/
+- "Train Passing By 105 with Crossing Bell, Horn, Pitch Change, Whistling, Track Noises.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/593054/
+- "Train Passing By 119 with Crossing Bell, Track Noises.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/593046/
+- "Train Passing By 138 with Whistling, Crossing Bell.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/592745/
+- "Train Passing By 135 with Crossing Bell, Horn, Pitch Change, Screeching.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/592744/
+- "Train Passing By 140 with Crossing Bell, Horn, Track Noises.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/592737/
+- "Train Passing By 123 with Crossing Bell, Horn, Whooshing.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/592729/
+- "Train Passing By 74 with Horn, Crossing Bell.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/591955/
+- "Train Passing By 90 with Crossing Bell, Horn, Pitch Change.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/591941/
+- "Train Passing By 24 with Crossing Bell, Gentle Horn.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/591914/
+- "Train Passing By 33 with Horn, Crossing Bell.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/591903/
+- "Train Passing By 35 with Horn, Crossing Bell.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/591893/
+- "Train Horn 21 with Crossing Bell.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/591829/
+- "Train Horn 23 with Crossing Bell.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/591827/
+- "Train Horn 6 with Crossing Bell.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/591826/
+- "Train Horn 7 with Crossing Bell.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/591815/
+- "Train Horn 22 with Crossing Bell, Arm Raising.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/591828/
+- "Train Passing By 76 with Horn, Crossing Bell.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/591953/
+- "Train Passing By 121 with Crossing Bell, Horn, Pitch Change, Track Noises.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/592731/
+- "Train Passing By 142 with Horn, Pitch Change, Crossing Bell,.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/593078/
+- "Train Horn 24 with Crossing Bell.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/591839/
+- "A harmonic city train crossing bell ringing continously // one long continuous take" by serøutōnin--deprivəd (zero) https://freesound.org/people/ser%C3%B8ut%C5%8Dnin--depriv%C9%99d/sounds/881677/
+- "Railroad crossing bell - Albi-madeleine" by Sadiquecat (zero) https://freesound.org/people/Sadiquecat/sounds/753073/
+- "Train Passing By 161 with Horn, Bells, Pitch Change, Whistling.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/593063/
+- "Train Passing By 102 with Bells, Horn, Whistling.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/593049/
+- "Train Passing By 118 with Horn, Bells, Whooshing.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/593041/
+- "Train Passing By 114 with Bells, Horn, Pitch Change, Whistling.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/593037/
+- "Train Passing By 71 with Horn, Bells.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/591952/
+- "Train Passing By 95 with Horn, Bells.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/591946/
+- "Train Passing By 37 with Several Bells, Horn, Whistling.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/591922/
+- "WCH E-Bell" by chungus43A (zero) https://freesound.org/people/chungus43A/sounds/720564/
+- "Train Passing By 149 with Bells, Horn, Pitch Change, Whistling.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/593085/
+- "Train Passing By 145 with Bells, Horn, Pitch Change.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/593081/
+- "Japanese Railway Level Crossing Electronic Beeping Loop." by JotrainG (zero) https://freesound.org/people/JotrainG/sounds/650317/
+- "train crossing bell.wav" by lipalearning (zero) https://freesound.org/people/lipalearning/sounds/427974/
+- "Railway Boom Gate Electronic Beeping Loop (2 Tone).wav" by JotrainG (zero) https://freesound.org/people/JotrainG/sounds/647679/
+- "G49-04-Long Rail Crossing Bell.wav" by craigsmith (zero) https://freesound.org/people/craigsmith/sounds/438793/
+- "G49-03-Rail Crossing Bell.wav" by craigsmith (zero) https://freesound.org/people/craigsmith/sounds/438792/
+- "G49-02-Rail Crossing Bell.wav" by craigsmith (zero) https://freesound.org/people/craigsmith/sounds/438791/
+- "Belgian Railroad Crossing Alarm Sound" by soundslikewillem (zero) https://freesound.org/people/soundslikewillem/sounds/248260/
+- "Train Horn 8 with Crossing Bell.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/591816/
+- "Train Horn 13 with Crossing Bell.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/591800/
+- "Train Horn 9 with Crossing Bell.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/591817/
+- "Train Horn 12 with Crossing Bell.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/591801/
+- "Train Passing By 27 with Steam Whistle, Several Bells.mp3" by FunWithSound (zero) https://freesound.org/people/FunWithSound/sounds/591900/
+- "GO Transit CEM Cab Car new horn" by chungus43A (zero) https://freesound.org/people/chungus43A/sounds/783762/
+- "GO Transit Cab Car K5LA horn" by chungus43A (zero) https://freesound.org/people/chungus43A/sounds/783761/
+- "RRCrossing.wav" by Mark_Ian (zero) https://freesound.org/people/Mark_Ian/sounds/240639/
+- "G19-11-Warped Railroad Bell.wav" by craigsmith (zero) https://freesound.org/people/craigsmith/sounds/438208/
+- "Railway/Level Crossing Sond Effect" by mpaol2023 (zero) https://freesound.org/people/mpaol2023/sounds/370824/
+- "ALRMBell_Cloche Alarme Passage à niveau Trains, En cours et Arret_DG_NONE" by damienpro1980 (zero) https://freesound.org/people/damienpro1980/sounds/784644/
+- "rr_cross5.wav" by roscoetoon (by) https://freesound.org/people/roscoetoon/sounds/26385/
+- "Railroad Crossing Bell with Lowering Gates 121616" by BobVoldar (by) https://freesound.org/people/BobVoldar/sounds/857565/
+- "Steam Train at Crossing" by Mark_MPT (zero) https://freesound.org/people/Mark_MPT/sounds/574922/
+- "Train Level Crossing Bell.wav" by cartoonrob (by) https://freesound.org/people/cartoonrob/sounds/538347/
+- "Train38.wav" by LG (by) https://freesound.org/people/LG/sounds/33806/
+- "Pedestrian Railroad Crossing Alarm Sound" by WeenyBeany (by) https://freesound.org/people/WeenyBeany/sounds/736979/
+- "train crossing signal" by scotcampbell (zero) https://freesound.org/people/scotcampbell/sounds/263395/
