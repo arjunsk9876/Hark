@@ -130,6 +130,7 @@ final class AudioClassifier {
                 labels: ResultsObserver.customLabels,
                 minimumConfidence: 0.5,
                 thresholds: UrgencySettings.standard.customThresholds,
+                repeatsRequired: UrgencySettings.standard.customRepeatsRequired,
                 onDetect: { [weak self] detections in
                     guard let self else { return }
                     Task { @MainActor in self.onDetections?(detections) }
@@ -328,6 +329,10 @@ nonisolated private final class ResultsObserver: NSObject, SNResultsObserving {
 
     private let labels: [String: SoundKind]
     private let thresholds: [String: Double]
+    private let repeatsRequired: Int
+    // Results in a row each sound has passed its threshold. Only touched from
+    // the analysis queue, which delivers results one at a time.
+    private var streaks: [SoundKind: Int] = [:]
     private let minimumConfidence: Double
     private let onDetect: @Sendable ([Detection]) -> Void
     private let onHeard: (@Sendable ([HeardLabel]) -> Void)?
@@ -336,11 +341,13 @@ nonisolated private final class ResultsObserver: NSObject, SNResultsObserving {
         labels: [String: SoundKind] = ResultsObserver.labels,
         minimumConfidence: Double,
         thresholds: [String: Double] = [:],
+        repeatsRequired: Int = 1,
         onDetect: @escaping @Sendable ([Detection]) -> Void,
         onHeard: (@Sendable ([HeardLabel]) -> Void)?
     ) {
         self.labels = labels
         self.thresholds = thresholds
+        self.repeatsRequired = repeatsRequired
         self.minimumConfidence = minimumConfidence
         self.onDetect = onDetect
         self.onHeard = onHeard
@@ -362,6 +369,14 @@ nonisolated private final class ResultsObserver: NSObject, SNResultsObserving {
                !detections.contains(where: { $0.kind == kind }) {
                 detections.append(Detection(kind: kind, confidence: classification.confidence))
             }
+        }
+        // A sound must pass its threshold several results in a row, which
+        // filters out one-off false alarms.
+        if repeatsRequired > 1 {
+            let present = Set(detections.map(\.kind))
+            for kind in Array(streaks.keys) where !present.contains(kind) { streaks[kind] = 0 }
+            for kind in present { streaks[kind, default: 0] += 1 }
+            detections = detections.filter { streaks[$0.kind, default: 0] >= repeatsRequired }
         }
         if !detections.isEmpty {
             onDetect(detections)

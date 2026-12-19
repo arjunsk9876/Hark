@@ -11,9 +11,9 @@ import SwiftUI
 enum MeasuredAccuracy {
     static let results: [(test: String, result: String)] = [
         ("Hark's extra model, all sounds (unseen recordings)", "70%"),
-        ("Railroad crossing bell: alerts that were right", "90%"),
-        ("Jackhammer: alerts that were right", "80%"),
-        ("Construction: alerts that were right", "80%"),
+        ("Railroad crossing bell: alerts that were right", "92%"),
+        ("Jackhammer: alerts that were right", "85%"),
+        ("Construction: alerts that were right", "85%"),
         ("How it was tested", "Short clips, not yet on a phone outdoors"),
     ]
 }
@@ -29,7 +29,7 @@ struct ModelFactsView: View {
             Section("Model") {
                 Text("Apple's built-in sound classifier (SoundAnalysis, version 1), trained by Apple. Hark does not train or change it.")
                 if AudioClassifier.hasCustomModel {
-                    Text("Hark's own small model adds railroad crossing bell, jackhammer, and construction. It was trained on clips from Freesound, UrbanSound8K, and ESC-50, and tested on recordings from people it had not heard before. It is less accurate than Apple's, so it only alerts when it is very sure.")
+                    Text("Hark's own small model adds railroad crossing bell, jackhammer, and construction. It was trained on clips from Freesound, UrbanSound8K, and ESC-50, and tested on recordings from people it had not heard before. It is less accurate than Apple's, so it only alerts when it hears the sound twice in a row.")
                 }
             }
 

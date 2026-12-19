@@ -34,7 +34,7 @@ detected yet.
 - Apple's built-in `SoundAnalysis` classifier (version 1) labels the audio. A
   second, small model of our own (`HarkSounds.mlmodel`, trained with Create ML,
   see `Training/`) adds railroad crossing bell, jackhammer, and construction.
-  Each sound has its own confidence cut-off, tuned on held-out clips. On unseen recordings it scored 70% overall.
+  Each sound has its own confidence cut-off, tuned on held-out clips, and must pass it twice in a row. On unseen recordings it scored 70% overall.
 - Each detected sound gets a live urgency score from 0 to 1, built from six
   signals: base danger of the sound, loudness above background noise, how
   fast it is getting louder, how suddenly it started, how long it has

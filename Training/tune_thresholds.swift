@@ -47,7 +47,7 @@ let classes = Set(all.map { $0.0 }).subtracting(["background"]).sorted()
 for cls in classes {
     var chosen: Double?
     var line = ""
-    for step in stride(from: 50, through: 99, by: 1) {
+    for step in stride(from: 30, through: 99, by: 1) {
         let t = Double(step) / 100
         // A window fires only if it and the previous `repeats - 1` windows of the
         // same clip all pass the threshold.

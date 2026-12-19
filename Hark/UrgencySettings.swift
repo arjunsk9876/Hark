@@ -19,14 +19,16 @@ nonisolated struct UrgencySettings: Sendable {
     // Classifier results below this confidence are ignored as noise.
     var minimumConfidence = 0.3
 
-    /// Confidence needed before Hark's own model alerts, per sound. Tuned on
-    /// held-out clips (Training/tune_thresholds.swift): about 90% of railroad
-    /// bell alerts and 80% of jackhammer and construction alerts were right.
+    /// Confidence needed before Hark's own model alerts, per sound, and how many
+    /// results in a row must reach it. Tuned on held-out clips
+    /// (Training/tune_thresholds.swift 0.85 2): about 92% of railroad bell
+    /// alerts and 85% of jackhammer and construction alerts were right.
     var customThresholds: [String: Double] = [
-        "railroad_crossing_bell": 0.57,
-        "jackhammer": 0.81,
-        "construction": 0.87,
+        "railroad_crossing_bell": 0.3,
+        "jackhammer": 0.5,
+        "construction": 0.5,
     ]
+    var customRepeatsRequired = 2
 
     // Score cut-offs.
     var alertMinimum = 0.25
