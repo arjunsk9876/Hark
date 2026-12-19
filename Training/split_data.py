@@ -33,6 +33,8 @@ def main():
     ap.add_argument("--test-share", type=float, default=0.2)
     ap.add_argument("--background", type=int, default=250)
     ap.add_argument("--seed", type=int, default=42)
+    ap.add_argument("--max-per-class", type=int, default=250,
+                    help="randomly keep at most this many clips per class")
     ap.add_argument("--merge", action="store_true",
                     help="combine confusable classes as listed in classes.json")
     args = ap.parse_args()
@@ -42,9 +44,11 @@ def main():
         shutil.rmtree(SPLIT)
 
     owner = {}
-    with (DATA / "freesound_manifest.csv").open() as f:
-        for row in csv.DictReader(f):
-            owner[(row["class"], row["id"])] = row["username"]
+    for name in ("freesound_manifest.csv", "us8k_manifest.csv"):
+        if (DATA / name).exists():
+            with (DATA / name).open() as f:
+                for row in csv.DictReader(f):
+                    owner[(row["class"], row["id"])] = row["username"]
 
     print(f"{'class':24} {'train':>6} {'test':>5}  test uploaders")
     merges = json.loads((HERE / "classes.json").read_text())["merges"] if args.merge else {}
@@ -59,6 +63,13 @@ def main():
             for c in clips(folder):
                 # Uploaders are kept together across the merged source folders.
                 by_owner[owner.get((folder.name, c.stem), f"own:{c.name}")].append(c)
+
+        everything = [(o, c) for o, v in sorted(by_owner.items()) for c in v]
+        if len(everything) > args.max_per_class:
+            everything = rng.sample(everything, args.max_per_class)
+            by_owner = collections.defaultdict(list)
+            for o, c in everything:
+                by_owner[o].append(c)
 
         owners = sorted(by_owner)
         rng.shuffle(owners)
