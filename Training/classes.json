@@ -11,7 +11,11 @@
       "car alarm",
       "car alarm siren outdoors",
       "car alarm street",
-      "vehicle alarm going off"
+      "vehicle alarm going off",
+      "car alarm beeping",
+      "car alarm wail",
+      "alarm car parked",
+      "vehicle theft alarm"
     ],
     "burglar_alarm": [
       "burglar alarm",
@@ -19,7 +23,12 @@
       "intruder alarm",
       "alarm bell building",
       "security alarm siren",
-      "alarm siren building outside"
+      "alarm siren building outside",
+      "alarm bell ringing loud",
+      "fire alarm bell",
+      "house alarm outside",
+      "intruder alarm bell box",
+      "alarm system siren"
     ],
     "jackhammer": [
       "jackhammer",
@@ -34,7 +43,14 @@
       "leafblower",
       "garden blower",
       "blower yard",
-      "backpack blower"
+      "backpack blower",
+      "blowing leaves",
+      "leaf blower outdoors",
+      "lawn equipment blower",
+      "yard work blower",
+      "electric leaf blower",
+      "stihl blower",
+      "garden leaf vacuum"
     ],
     "construction": [
       "construction site",

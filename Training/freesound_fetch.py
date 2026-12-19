@@ -12,13 +12,16 @@ dominate a class.
 
 Usage: FREESOUND_API_KEY=... python3 Training/freesound_fetch.py
            [--per-class 80] [--pages 3] [--max-per-uploader 6]
+           [--allow-nc] [--only leaf_blower,car_alarm,burglar_alarm]
 """
 import argparse, collections, csv, json, os, pathlib, time, urllib.parse, urllib.request
 
 HERE = pathlib.Path(__file__).parent
 DATA = HERE / "Data"
 API = "https://freesound.org/apiv2/search/text/"
-FILTER = 'license:("Creative Commons 0" OR "Attribution") duration:[1 TO 30]'
+FILTER_OPEN = 'license:("Creative Commons 0" OR "Attribution") duration:[1 TO 30]'
+FILTER_NC = ('license:("Creative Commons 0" OR "Attribution" OR "Attribution Noncommercial") '
+             'duration:[1 TO 30]')
 
 
 def get(url):
@@ -31,6 +34,9 @@ def main():
     ap.add_argument("--per-class", type=int, default=80)
     ap.add_argument("--pages", type=int, default=3)
     ap.add_argument("--max-per-uploader", type=int, default=6)
+    ap.add_argument("--allow-nc", action="store_true",
+                    help="also keep CC BY-NC clips (non-commercial use only)")
+    ap.add_argument("--only", help="comma-separated class names to fetch")
     args = ap.parse_args()
 
     key = os.environ.get("FREESOUND_API_KEY")
@@ -55,6 +61,8 @@ def main():
             w.writerow(["class", "id", "name", "username", "license", "url", "file"])
 
         for cls, queries in classes.items():
+            if args.only and cls not in args.only.split(","):
+                continue
             out = DATA / cls
             out.mkdir(exist_ok=True)
             seen = {p.stem for p in out.iterdir()}
@@ -65,7 +73,7 @@ def main():
                         break
                     params = urllib.parse.urlencode({
                         "query": q, "token": key, "page_size": 50, "page": page,
-                        "filter": FILTER,
+                        "filter": FILTER_NC if args.allow_nc else FILTER_OPEN,
                         "fields": "id,name,username,license,url,previews",
                     })
                     try:
