@@ -4,6 +4,7 @@
 //
 
 @preconcurrency import AVFoundation
+import CoreML
 @preconcurrency import SoundAnalysis
 
 /// One supported sound the classifier heard, with how sure it is.
@@ -46,12 +47,20 @@ final class AudioClassifier {
 
     /// Sounds that have a matching label in the built-in classifier.
     static var detectableKinds: Set<SoundKind> {
-        Set(ResultsObserver.labels.values)
+        var kinds = Set(ResultsObserver.labels.values)
+        if hasCustomModel { kinds.formUnion(ResultsObserver.customLabels.values) }
+        return kinds
+    }
+
+    /// Whether the extra sound model is bundled with the app.
+    static var hasCustomModel: Bool {
+        Bundle.main.url(forResource: "HarkSounds", withExtension: "mlmodelc") != nil
     }
 
     private var engine = AVAudioEngine()
     private var analyzer: SNAudioStreamAnalyzer?
     private var observer: ResultsObserver?
+    private var customObserver: ResultsObserver?
     private var notificationTokens: [NSObjectProtocol] = []
 
     init() {
@@ -112,6 +121,24 @@ final class AudioClassifier {
         let request = try SNClassifySoundRequest(classifierIdentifier: .version1)
         try analyzer.add(request, withObserver: observer)
 
+        // Hark's own model for sounds Apple's classifier lacks. If it is
+        // missing or fails to load, listening still works without it.
+        if let url = Bundle.main.url(forResource: "HarkSounds", withExtension: "mlmodelc"),
+           let model = try? MLModel(contentsOf: url),
+           let custom = try? SNClassifySoundRequest(mlModel: model) {
+            let customObserver = ResultsObserver(
+                labels: ResultsObserver.customLabels,
+                minimumConfidence: UrgencySettings.standard.customMinimumConfidence,
+                onDetect: { [weak self] detections in
+                    guard let self else { return }
+                    Task { @MainActor in self.onDetections?(detections) }
+                },
+                onHeard: nil
+            )
+            try? analyzer.add(custom, withObserver: customObserver)
+            self.customObserver = customObserver
+        }
+
         let reportLoudness: @Sendable (Double) -> Void = { [weak self] level in
             guard let self else { return }
             Task { @MainActor in self.onLoudness?(level) }
@@ -138,6 +165,7 @@ final class AudioClassifier {
         analyzer?.removeAllRequests()
         analyzer = nil
         observer = nil
+        customObserver = nil
         isListening = false
     }
 
@@ -176,6 +204,7 @@ final class AudioClassifier {
                 self.isListening = false
                 self.analyzer = nil
                 self.observer = nil
+                self.customObserver = nil
                 self.engine = AVAudioEngine()
                 self.resumeIfNeeded()
             }
@@ -284,18 +313,30 @@ nonisolated private final class ResultsObserver: NSObject, SNResultsObserving {
         "helicopter": .helicopter,
     ]
 
+    // Class names in Hark's own model (Training/). Only sounds that scored well
+    // on unseen recordings are used. The model also knows car alarm, burglar
+    // alarm, and leaf blower, but they were too unreliable to alert on.
+    static let customLabels: [String: SoundKind] = [
+        "railroad_crossing_bell": .railroadCrossingBell,
+        "jackhammer": .jackhammer,
+        "construction": .construction,
+    ]
+
     // How many raw labels the debug view shows.
     private static let heardCount = 5
 
+    private let labels: [String: SoundKind]
     private let minimumConfidence: Double
     private let onDetect: @Sendable ([Detection]) -> Void
-    private let onHeard: @Sendable ([HeardLabel]) -> Void
+    private let onHeard: (@Sendable ([HeardLabel]) -> Void)?
 
     init(
+        labels: [String: SoundKind] = ResultsObserver.labels,
         minimumConfidence: Double,
         onDetect: @escaping @Sendable ([Detection]) -> Void,
-        onHeard: @escaping @Sendable ([HeardLabel]) -> Void
+        onHeard: (@Sendable ([HeardLabel]) -> Void)?
     ) {
+        self.labels = labels
         self.minimumConfidence = minimumConfidence
         self.onDetect = onDetect
         self.onHeard = onHeard
@@ -304,15 +345,15 @@ nonisolated private final class ResultsObserver: NSObject, SNResultsObserving {
     func request(_ request: SNRequest, didProduce result: SNResult) {
         guard let result = result as? SNClassificationResult else { return }
 
-        onHeard(result.classifications.prefix(Self.heardCount).map {
-            HeardLabel(identifier: $0.identifier, confidence: $0.confidence, kind: Self.labels[$0.identifier])
+        onHeard?(result.classifications.prefix(Self.heardCount).map {
+            HeardLabel(identifier: $0.identifier, confidence: $0.confidence, kind: labels[$0.identifier])
         })
 
         // Classifications are sorted from most to least confident, so the
         // first label seen for each sound is its best one.
         var detections: [Detection] = []
         for classification in result.classifications where classification.confidence >= minimumConfidence {
-            if let kind = Self.labels[classification.identifier],
+            if let kind = labels[classification.identifier],
                !detections.contains(where: { $0.kind == kind }) {
                 detections.append(Detection(kind: kind, confidence: classification.confidence))
             }

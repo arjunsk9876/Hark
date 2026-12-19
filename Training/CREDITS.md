@@ -2,6 +2,8 @@
 
 Audio clips from Freesound (https://freesound.org), used to train the extra
 sound model. ESC-50 (Piczak, 2015, CC BY-NC 3.0) supplies the background class.
+UrbanSound8K (Salamon, Jacoby, Bello, 2014, CC BY-NC 4.0, non-commercial) supplies
+jackhammer and drilling clips (see Data/us8k_manifest.csv).
 
 Licenses: http://creativecommons.org/publicdomain/zero/1.0/: 255, http://creativecommons.org/licenses/by/3.0/: 28, https://creativecommons.org/licenses/by/4.0/: 57
 

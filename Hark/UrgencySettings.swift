@@ -19,6 +19,9 @@ nonisolated struct UrgencySettings: Sendable {
     // Classifier results below this confidence are ignored as noise.
     var minimumConfidence = 0.3
 
+    /// Hark's own model was tested on less data, so it must be surer before alerting.
+    var customMinimumConfidence = 0.8
+
     // Score cut-offs.
     var alertMinimum = 0.25
     var mediumUrgency = 0.4

@@ -23,13 +23,18 @@ Hark listens for 36 sounds in seven groups:
   construction, helicopter
 
 Apple's built-in classifier has no label for railroad crossing bell, car
-alarm, burglar alarm, jackhammer, leaf blower, or construction machinery, so
-those six are not detected yet.
+alarm, burglar alarm, jackhammer, leaf blower, or construction machinery. Our
+own model covers railroad crossing bell, jackhammer, and construction. Car
+alarm, burglar alarm, and leaf blower tested too unreliably, so they are not
+detected yet.
 
 ## How it works
 
 - Microphone audio is streamed with `AVAudioEngine`.
-- Apple's built-in `SoundAnalysis` classifier (version 1) labels the audio.
+- Apple's built-in `SoundAnalysis` classifier (version 1) labels the audio. A
+  second, small model of our own (`HarkSounds.mlmodel`, trained with Create ML,
+  see `Training/`) adds railroad crossing bell, jackhammer, and construction.
+  It only alerts above 0.8 confidence. On unseen recordings it scored 66% overall.
 - Each detected sound gets a live urgency score from 0 to 1, built from six
   signals: base danger of the sound, loudness above background noise, how
   fast it is getting louder, how suddenly it started, how long it has
