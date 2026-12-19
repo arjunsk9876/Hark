@@ -31,7 +31,7 @@ def put(files, side, cls):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--test-share", type=float, default=0.2)
-    ap.add_argument("--background", type=int, default=250)
+    ap.add_argument("--background", type=int, default=500)
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--max-per-class", type=int, default=250,
                     help="randomly keep at most this many clips per class")
@@ -97,9 +97,16 @@ def main():
         print(f"{cls:24} {len(train):6} {len(test):5}  {len(test_owners)}")
 
     # Background: ESC-50 names look like fold-id-take-target.wav.
+    # UrbanSound8K background clips are split by Freesound source id instead.
+    def in_test(c):
+        if c.name.startswith("us8k_"):
+            fs = owner.get(("background", c.stem), "us8k-fs0")
+            return int(fs.replace("us8k-fs", "") or 0) % 5 == 0
+        return c.name.startswith("5-")
+
     bg = clips(DATA / "background")
-    test_bg = [c for c in bg if c.name.startswith("5-")]
-    train_bg = [c for c in bg if not c.name.startswith("5-")]
+    test_bg = [c for c in bg if in_test(c)]
+    train_bg = [c for c in bg if not in_test(c)]
     rng.shuffle(train_bg)
     rng.shuffle(test_bg)
     put(train_bg[: args.background], "train", "background")

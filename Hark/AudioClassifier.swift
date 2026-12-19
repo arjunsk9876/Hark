@@ -128,7 +128,8 @@ final class AudioClassifier {
            let custom = try? SNClassifySoundRequest(mlModel: model) {
             let customObserver = ResultsObserver(
                 labels: ResultsObserver.customLabels,
-                minimumConfidence: UrgencySettings.standard.customMinimumConfidence,
+                minimumConfidence: 0.5,
+                thresholds: UrgencySettings.standard.customThresholds,
                 onDetect: { [weak self] detections in
                     guard let self else { return }
                     Task { @MainActor in self.onDetections?(detections) }
@@ -326,6 +327,7 @@ nonisolated private final class ResultsObserver: NSObject, SNResultsObserving {
     private static let heardCount = 5
 
     private let labels: [String: SoundKind]
+    private let thresholds: [String: Double]
     private let minimumConfidence: Double
     private let onDetect: @Sendable ([Detection]) -> Void
     private let onHeard: (@Sendable ([HeardLabel]) -> Void)?
@@ -333,10 +335,12 @@ nonisolated private final class ResultsObserver: NSObject, SNResultsObserving {
     init(
         labels: [String: SoundKind] = ResultsObserver.labels,
         minimumConfidence: Double,
+        thresholds: [String: Double] = [:],
         onDetect: @escaping @Sendable ([Detection]) -> Void,
         onHeard: (@Sendable ([HeardLabel]) -> Void)?
     ) {
         self.labels = labels
+        self.thresholds = thresholds
         self.minimumConfidence = minimumConfidence
         self.onDetect = onDetect
         self.onHeard = onHeard
@@ -352,7 +356,8 @@ nonisolated private final class ResultsObserver: NSObject, SNResultsObserving {
         // Classifications are sorted from most to least confident, so the
         // first label seen for each sound is its best one.
         var detections: [Detection] = []
-        for classification in result.classifications where classification.confidence >= minimumConfidence {
+        for classification in result.classifications
+        where classification.confidence >= (thresholds[classification.identifier] ?? minimumConfidence) {
             if let kind = labels[classification.identifier],
                !detections.contains(where: { $0.kind == kind }) {
                 detections.append(Detection(kind: kind, confidence: classification.confidence))

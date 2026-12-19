@@ -15,6 +15,10 @@ DATA = HERE / "Data"
 TMP = pathlib.Path(sys.argv[1])
 BASE = "https://huggingface.co/datasets/danavery/urbansound8K/resolve/main/"
 TARGET = {"jackhammer": "jackhammer", "drilling": "construction"}
+# Everyday outdoor noise that Hark should NOT alert on. Classes Apple's model
+# already handles (car horn, siren, dog bark, gun shot) are left out.
+BACKGROUND = {"air_conditioner", "children_playing", "street_music", "engine_idling"}
+BG_CAP = 130  # per class, so no single noise dominates
 
 tree = json.load(urllib.request.urlopen(
     "https://huggingface.co/api/datasets/danavery/urbansound8K/tree/main/data"))
@@ -31,10 +35,26 @@ with manifest.open("a", newline="") as mf:
         subprocess.run(["curl", "-sL", "-o", str(local), BASE + path], check=True)
         t = pq.read_table(local, columns=["audio", "slice_file_name", "fsID", "class"])
         kept = 0
+        bg_kept = {}
         for audio, name, fs, cls in zip(*(t[c].to_pylist() for c in
                                           ["audio", "slice_file_name", "fsID", "class"])):
+            if cls in BACKGROUND:
+                done = len(list((DATA / "background").glob(f"us8k_{cls}_*")))
+                if done + bg_kept.get(cls, 0) >= BG_CAP:
+                    continue
+                dest = DATA / "background"
+                dest.mkdir(exist_ok=True)
+                stem = f"us8k_{cls}_" + pathlib.Path(name).stem
+                (dest / (stem + ".wav")).write_bytes(audio["bytes"])
+                w.writerow(["background", stem, f"us8k-fs{fs}", "CC BY-NC 4.0",
+                            "https://urbansounddataset.weebly.com/urbansound8k.html"])
+                bg_kept[cls] = bg_kept.get(cls, 0) + 1
+                continue
             if cls not in TARGET:
                 continue
+            stem0 = "us8k_" + pathlib.Path(name).stem
+            if (DATA / TARGET[cls] / (stem0 + ".wav")).exists():
+                continue  # already fetched on an earlier run
             dest = DATA / TARGET[cls]
             dest.mkdir(exist_ok=True)
             stem = "us8k_" + pathlib.Path(name).stem

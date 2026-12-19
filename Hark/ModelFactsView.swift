@@ -10,10 +10,10 @@ import SwiftUI
 /// ("Accuracy with wind and traffic", "74%").
 enum MeasuredAccuracy {
     static let results: [(test: String, result: String)] = [
-        ("Hark's extra model, all sounds (unseen recordings)", "66%"),
-        ("Railroad crossing bell: right when it alerts", "91%"),
-        ("Jackhammer: right when it alerts", "76%"),
-        ("Construction: right when it alerts", "68%"),
+        ("Hark's extra model, all sounds (unseen recordings)", "70%"),
+        ("Railroad crossing bell: alerts that were right", "90%"),
+        ("Jackhammer: alerts that were right", "80%"),
+        ("Construction: alerts that were right", "80%"),
         ("How it was tested", "Short clips, not yet on a phone outdoors"),
     ]
 }
